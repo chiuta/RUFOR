@@ -1,0 +1,198 @@
+{
+ "pages": 1060,
+ "bytes": 83330446,
+ "mb": 79.5,
+ "kb_avg": 76.8,
+ "img_pages": 260,
+ "series": [
+  {
+   "id": "s01",
+   "pages": 27,
+   "bytes": 1259512,
+   "kb_avg": 45.6,
+   "img_pages": 3
+  },
+  {
+   "id": "s02",
+   "pages": 29,
+   "bytes": 1984844,
+   "kb_avg": 66.8,
+   "img_pages": 7
+  },
+  {
+   "id": "s03",
+   "pages": 26,
+   "bytes": 2204248,
+   "kb_avg": 82.8,
+   "img_pages": 9
+  },
+  {
+   "id": "s04",
+   "pages": 39,
+   "bytes": 3724206,
+   "kb_avg": 93.3,
+   "img_pages": 19
+  },
+  {
+   "id": "s05",
+   "pages": 33,
+   "bytes": 2979056,
+   "kb_avg": 88.2,
+   "img_pages": 12
+  },
+  {
+   "id": "s06",
+   "pages": 31,
+   "bytes": 2836986,
+   "kb_avg": 89.4,
+   "img_pages": 14
+  },
+  {
+   "id": "s07",
+   "pages": 28,
+   "bytes": 1976430,
+   "kb_avg": 68.9,
+   "img_pages": 8
+  },
+  {
+   "id": "s08",
+   "pages": 28,
+   "bytes": 1284460,
+   "kb_avg": 44.8,
+   "img_pages": 2
+  },
+  {
+   "id": "s09",
+   "pages": 26,
+   "bytes": 1683610,
+   "kb_avg": 63.2,
+   "img_pages": 5
+  },
+  {
+   "id": "s10",
+   "pages": 27,
+   "bytes": 1804210,
+   "kb_avg": 65.3,
+   "img_pages": 5
+  },
+  {
+   "id": "s11",
+   "pages": 25,
+   "bytes": 1454238,
+   "kb_avg": 56.8,
+   "img_pages": 3
+  },
+  {
+   "id": "s12",
+   "pages": 23,
+   "bytes": 1157470,
+   "kb_avg": 49.1,
+   "img_pages": 3
+  },
+  {
+   "id": "s13",
+   "pages": 25,
+   "bytes": 1692348,
+   "kb_avg": 66.1,
+   "img_pages": 6
+  },
+  {
+   "id": "s14",
+   "pages": 25,
+   "bytes": 2001966,
+   "kb_avg": 78.2,
+   "img_pages": 6
+  },
+  {
+   "id": "s15",
+   "pages": 27,
+   "bytes": 1596734,
+   "kb_avg": 57.8,
+   "img_pages": 5
+  },
+  {
+   "id": "s16",
+   "pages": 28,
+   "bytes": 1411842,
+   "kb_avg": 49.2,
+   "img_pages": 4
+  },
+  {
+   "id": "s17",
+   "pages": 53,
+   "bytes": 2439920,
+   "kb_avg": 45.0,
+   "img_pages": 3
+  },
+  {
+   "id": "s18",
+   "pages": 52,
+   "bytes": 2634314,
+   "kb_avg": 49.5,
+   "img_pages": 3
+  },
+  {
+   "id": "s19",
+   "pages": 49,
+   "bytes": 1961354,
+   "kb_avg": 39.1,
+   "img_pages": 2
+  },
+  {
+   "id": "s20",
+   "pages": 53,
+   "bytes": 3116862,
+   "kb_avg": 57.4,
+   "img_pages": 3
+  },
+  {
+   "id": "s21",
+   "pages": 54,
+   "bytes": 5303712,
+   "kb_avg": 95.9,
+   "img_pages": 13
+  },
+  {
+   "id": "s22",
+   "pages": 73,
+   "bytes": 7697010,
+   "kb_avg": 103.0,
+   "img_pages": 30
+  },
+  {
+   "id": "s23",
+   "pages": 54,
+   "bytes": 8085706,
+   "kb_avg": 146.2,
+   "img_pages": 28
+  },
+  {
+   "id": "s24",
+   "pages": 57,
+   "bytes": 5924708,
+   "kb_avg": 101.5,
+   "img_pages": 19
+  },
+  {
+   "id": "s25",
+   "pages": 66,
+   "bytes": 5360170,
+   "kb_avg": 79.3,
+   "img_pages": 17
+  },
+  {
+   "id": "s26",
+   "pages": 42,
+   "bytes": 3120470,
+   "kb_avg": 72.6,
+   "img_pages": 8
+  },
+  {
+   "id": "s27",
+   "pages": 60,
+   "bytes": 6634060,
+   "kb_avg": 108.0,
+   "img_pages": 23
+  }
+ ]
+}
