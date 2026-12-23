@@ -226,3 +226,15 @@ html.rf-lock,html.rf-lock body{overflow:hidden;overscroll-behavior:none}
 .rf-now{background:color-mix(in srgb,var(--acc) 20%,transparent)!important;outline:2px solid var(--acc);outline-offset:3px}
 .rf:not(.m) .rf-sl{position:relative}
 .rf-rd[hidden]{display:none}
+/* mobil: zoomul stă în bara de jos, nu peste pagina scanată */
+.rf.m .rf-tools{grid-template-columns:repeat(20,minmax(0,1fr))}
+.rf.m .rf-tools>*{grid-column:span 4}
+.rf.m .rf-tools>.nv[data-a=prev]{grid-column:1/4}.rf.m .rf-ind{grid-column:4/10;text-align:center}.rf.m .rf-tools>.nv[data-a=next]{grid-column:18/21}
+.rf.m .rf-zg{position:static;grid-row:1;grid-column:10/18;display:flex;align-items:center;justify-content:center;gap:0;padding:0;border:1px solid var(--line);border-radius:999px;background:none}
+.rf.m .rf-zg .rf-b{flex:1;min-width:0}.rf.m .rf-zg .rf-zv{min-width:0;font-size:.8rem}
+.rf.m .rf-hint{display:none}
+@media(max-height:500px){
+  .rf.m .rf-tools{grid-template-columns:44px minmax(4.5rem,1.4fr) 44px 132px repeat(5,minmax(0,1fr))}
+  .rf.m .rf-tools>*{grid-column:auto}
+  .rf.m .rf-tools>.nv[data-a=prev]{grid-column:1}.rf.m .rf-ind{grid-column:2}.rf.m .rf-tools>.nv[data-a=next]{grid-column:3}.rf.m .rf-zg{grid-column:4}
+}
